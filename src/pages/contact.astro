@@ -1,0 +1,108 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Contact";
+const description = "Get in touch with the Feierlaster.";
+---
+
+<BaseLayout title={title} description={description} lang="en">
+
+  <main style="max-width: 760px; margin: 0 auto; padding: 0 1rem; text-align:center;">
+
+    <h1>Contact</h1>
+    <p>
+      If you want to collaborate, book the Feierlaster, support the project or
+      simply reach out — this is the place.
+    </p>
+
+    <form
+      method="POST"
+      action="https://formspree.io/f/xvzzknnj"
+      class="contact-form"
+    >
+      <label>
+        Name
+        <input type="text" name="name" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" required />
+      </label>
+
+      <label>
+        Mobile Number
+        <input type="tel" name="mobile" required />
+      </label>
+
+      <label>
+        I am interested in:
+        <select name="interest" required>
+          <option value="Booking the Feierlaster">Booking the Feierlaster</option>
+          <option value="Collaboration">Collaboration</option>
+          <option value="Support / Donation">Support / Donation</option>
+          <option value="General Questions">General Questions</option>
+        </select>
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="6"></textarea>
+      </label>
+
+      <input type="hidden" name="_subject" value="New Feierlaster Contact" />
+
+      <br>
+      <button type="submit">Send Message</button>
+    </form>
+
+  </main>
+
+</BaseLayout>
+
+<style>
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 2rem auto 0;
+    max-width: 420px; /* macht die Felder schmaler */
+  }
+
+  .contact-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #eee;
+  }
+
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form select {
+    margin-top: 0.4rem;
+    padding: 0.7rem;
+    border: 1px solid #444;
+    background: #111;
+    color: #eee;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+  }
+
+  .contact-form button {
+    padding: 0.9rem 1.2rem;
+    background: #ffcc00;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+  }
+
+  .contact-form button:hover {
+    opacity: 0.85;
+  }
+</style>

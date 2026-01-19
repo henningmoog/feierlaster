@@ -1,0 +1,33 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Feierlaster Social";
+const description = "Feierlaster – Social Hero.";
+---
+
+<BaseLayout title={title} description={description} lang="de">
+
+  <section class="hero">
+    <img src="/images/killerbeats.jpg" alt="Feierlaster Social" class="hero-img" />
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-img {
+    max-width: 90vw;
+    max-height: 80vh;
+    height: auto;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+  }
+</style>

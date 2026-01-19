@@ -1,0 +1,142 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Der, Die, Das Feierlaster";
+const description = "Energieautarke, nachhaltige Events, Eventsysteme und Wohninstallation";
+---
+
+<BaseLayout title={title} description={description} lang="de">
+
+  <!-- INTRO TEXTBLOCK -->
+  <section class="intro">
+    <h1>The FEIERLASTER</h1>
+    <p>Energy-independent, sustainable events & mobile installations</p>
+  </section>
+
+  <!-- PANORAMA HERO / GALLERY -->
+  <section class="hero gallery">
+    <a href="/images/gallery1.jpg" data-pswp-width="1600" data-pswp-height="900">
+      <img src="/images/gallery1.jpg" alt="Feierlaster" class="hero-img" />
+    </a>
+
+    <!-- Hidden gallery images -->
+ <a href="/images/gallery2.jpg" data-pswp-width="1600" data-pswp-height="900" style="display:none"></a>
+    <a href="/images/gallery3.jpg" data-pswp-width="1600" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallery4.jpg" data-pswp-width="1600" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallery5.jpg" data-pswp-width="1200" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallery6.jpg" data-pswp-width="1600" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallery7.jpg" data-pswp-width="1600" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallery8.jpg" data-pswp-width="1000" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallery9.jpg" data-pswp-width="1600" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallery10.jpg" data-pswp-width="1400" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallary11.jpg" data-pswp-width="1500" data-pswp-height="900" style="display:none"></a>
+<a href="/images/gallary12.jpg" data-pswp-width="1600" data-pswp-height="900" style="display:none"></a>
+
+  </section>
+
+  <!-- CONTENT -->
+  <main class="content">
+
+
+
+    <h2>Das Feierlaster</h2>
+    <p>Come on, dance with us<br>
+
+Move your body + lots of beats<br>
+
+    Feiern mit dem Laster<br>
+Kommt und feiert mit uns! <br>
+An den schönsten Orten, <br>
+ob in den Bergen oder am Meer, <br>
+in der Stadt oder im Wald.<br><br>
+
+
++++ Euer Feierlaster +++
+
+    </p>
+
+ 
+<br>
+ <h2>Einsatzbereiche</h2>
+<p>
+  Nachhaltige Events & Festivals<br>
+  Mobile Bars, DJ‑Booths, Food‑Setups<br>
+  Off‑Grid Wohninstallationen<br>
+  Temporäre Arbeitsräume<br>
+  Autarke Kunst‑ und Kulturprojekte
+</p>
+<br>
+   <h2>Features</h2>
+<p>
+  Energieautark durch Solar & Batteriesysteme<br>
+  Modulare Innenausstattung<br>
+  Nachhaltige Materialien<br>
+  Transportabel, flexibel, sofort einsatzbereit<br>
+  Optional: Wasser, Licht, Sound, Infrastruktur
+</p>
+<br>
+    <h2>Buchen oder Anfragen</h2>
+    <p>
+      Du möchtest den Feierlaster für ein Event, eine Installation oder ein Projekt nutzen?
+      Schreib uns kurz dein Datum und deinen Bedarf.
+    </p>
+
+    <p><strong><a href="/contact">Kontakt aufnehmen</a></strong></p>
+
+  </main>
+
+</BaseLayout>
+
+<style>
+  /* INTRO TEXTBLOCK */
+  .intro {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 2rem;
+    text-align: center;
+    color: #eee;
+  }
+
+  .intro h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.02em;
+  }
+
+  .intro p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+  }
+
+  /* PANORAMA HERO */
+  .hero {
+    width: 100%;
+    max-width: 1400px; /* verhindert endlos breit */
+    margin: 0 auto;
+    height: 60vh;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* CONTENT */
+  .content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 4rem;
+    color: #eee;
+    text-align: center;
+  }
+
+  .content ul {
+    text-align: left;
+    margin: 1rem auto 2rem;
+    max-width: 500px;
+  }
+</style>

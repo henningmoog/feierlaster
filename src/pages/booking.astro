@@ -1,0 +1,99 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Feierlaster Booking";
+const description = "Den energieautarken Feierlaster für Events, Kultur und private Feiern buchen.";
+---
+
+
+
+<BaseLayout title={title} description={description} lang="de">
+ 
+  
+  <section class="content">
+    <h1>Der Feierlaster</h1>
+    <p>
+      Wir haben alles, was zu einer richtigen Party gehört: Getränke, Street‑Food,
+      Musik‑Acts und natürlich die Lust am Feiern!
+    </p>
+
+    <p>
+      Der Feierlaster bietet handgemachte Getränke, Snacks und Kultur – und steht
+      gleichzeitig für ein nachhaltiges, verantwortungsbewusstes Konzept im Umgang
+      mit unserem Planeten und seinen Bewohnern. Alles ist darauf ausgerichtet,
+      ein friedvolles, zukunftsfähiges Miteinander zu fördern.
+    </p>
+ <!-- HERO PANORAMA -->
+  <section class="hero">
+    <img src="/images/feierlaster-booking.jpg" alt="Feierlaster" class="hero-img" />
+  </section>
+
+    <p>
+      Eingebaut ist zum Beispiel eine gasbetriebene Fritteuse. Das verwendete
+      Pflanzenöl wird nach dem Frittieren gereinigt und als Kraftstoff weiterverwendet.
+      Der CO₂‑Wert, den die Pflanze während ihres Wachstums aufgenommen hat,
+      entspricht dem Wert, der bei der Verbrennung entsteht – ein nahezu
+      geschlossener Kreislauf.
+    </p>
+
+    <p>
+      Alle elektrischen Geräte werden über Lithium‑Eisen‑Phosphat‑Batteriespeicher
+      betrieben, die sich während der Fahrt über die Lichtmaschine und zusätzlich
+      über Solarmodule wieder aufladen.
+    </p>
+
+    <p>
+      Der Feierlaster ist ein mobiles, energieautarkes Eventsystem.
+    </p>
+
+
+    <h2>Booking</h2>
+    <p>
+      Gerne könnt ihr den Feierlaster und die dazugehörige
+      <strong>Hans Dampf Kaffeebar</strong> für eure Veranstaltung oder privaten
+      Feste buchen.
+    </p>
+
+    <p>
+      Kontaktiert uns und besprecht mit unserem Team die Details.
+    </p>
+
+    <p>
+      <strong><a href="/contact">Kontakt aufnehmen</a></strong>
+    </p>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* HERO PANORAMA */
+  .hero {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto 2rem;
+    overflow: hidden;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 21/9;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+  }
+
+  /* CONTENT */
+  .content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+    text-align: center;
+    color: #eee;
+  }
+
+  .content p {
+    margin-bottom: 1.6rem;
+    line-height: 1.55;
+  }
+</style>

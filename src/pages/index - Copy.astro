@@ -1,0 +1,98 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Der, Die, Das Feierlaster";
+const description =
+  "Energieautarke, nachhaltige Events, Eventsysteme und Wohninstallation";
+---
+
+<BaseLayout title={title} description={description} lang="de">
+
+  <main style="max-width: 760px; margin: 0 auto; padding: 0 1rem;">
+
+    <!-- HEADLINE -->
+    <h1>Der, Die, Das Feierlaster</h1>
+
+    <p>
+      Energieautarke, nachhaltige Events, Eventsysteme und Wohninstallationen.
+      Mobil, flexibel, unabhängig – gebaut für Menschen, die Freiheit und
+      Funktionalität verbinden wollen.
+    </p>
+
+    <!-- GALLERY (1 sichtbares Bild, Rest unsichtbar) -->
+    <div class="gallery" style="margin:2rem 0;">
+      <!-- Sichtbares Bild -->
+      <a
+        href="/images/gallery1.jpg"
+       
+      >
+        <img
+          src="/images/gallery1.jpg"
+          alt="Feierlaster"
+          loading="lazy"
+          style="width:100%; height:auto; border-radius:6px;"
+        />
+      </a>
+
+      <!-- Unsichtbare Bilder (optional) -->
+      <a
+        href="/images/gallery2.jpg"
+        data-pswp-width="1600"
+        data-pswp-height="1067"
+        style="display:none"
+      >
+        <img src="/images/gallery2.jpg" alt="Feierlaster" loading="lazy" />
+      </a>
+
+      <a
+        href="/images/gallery3.jpg"
+        data-pswp-width="1600"
+        data-pswp-height="1067"
+        style="display:none"
+      >
+        <img src="/images/gallery3.jpg" alt="Feierlaster" loading="lazy" />
+      </a>
+    </div>
+
+    <!-- SECTION: Was ist der Feierlaster? -->
+    <h2>Was ist der Feierlaster?</h2>
+    <p>
+      Ein energieautarkes, mobiles System für Events, Installationen und
+      temporäre Wohnlösungen. Der Feierlaster kombiniert Strom, Wasser,
+      Infrastruktur und Raum – komplett unabhängig und nachhaltig.
+    </p>
+
+    <!-- SECTION: Einsatzbereiche -->
+    <h2>Einsatzbereiche</h2>
+    <ul>
+      <li>Nachhaltige Events & Festivals</li>
+      <li>Mobile Bars, DJ‑Booths, Food‑Setups</li>
+      <li>Off‑Grid Wohninstallationen</li>
+      <li>Temporäre Arbeitsräume</li>
+      <li>Autarke Kunst‑ und Kulturprojekte</li>
+    </ul>
+
+    <!-- SECTION: Features -->
+    <h2>Features</h2>
+    <ul>
+      <li>Energieautark durch Solar & Batteriesysteme</li>
+      <li>Modulare Innenausstattung</li>
+      <li>Nachhaltige Materialien</li>
+      <li>Transportabel, flexibel, sofort einsatzbereit</li>
+      <li>Optional: Wasser, Licht, Sound, Infrastruktur</li>
+    </ul>
+
+    <!-- SECTION: CTA -->
+    <h2>Buchen oder Anfragen</h2>
+    <p>
+      Du möchtest den Feierlaster für ein Event, eine Installation oder ein
+      Projekt nutzen? Schreib uns kurz dein Datum und deinen Bedarf.
+    </p>
+
+    <p>
+      <strong><a href="/contact">Kontakt aufnehmen</a></strong>
+    </p>
+
+  </main>
+
+</BaseLayout>

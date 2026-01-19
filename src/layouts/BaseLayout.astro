@@ -1,0 +1,128 @@
+---
+const { title, description, lang = "de" } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- PhotoSwipe CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/photoswipe@5/dist/photoswipe.css"
+    />
+  </head>
+
+  <body>
+
+    <!-- TOP NAV -->
+    <nav class="top-nav">
+      <div class="nav-inner">
+      <a href="/">Laster</a>
+        <a href="/booking">Booking</a>
+        <a href="/spenden">Spenden</a>
+      </div>
+    </nav>
+
+    <!-- PAGE CONTENT -->
+    <slot />
+
+    <!-- FOOTER -->
+    <footer>
+      <nav class="footer-nav">
+        <a href="/contact">Contact</a>
+        <a href="/social">Social Media</a>
+        <a href="/impressum">Impressum</a>
+      </nav>
+    </footer>
+
+    <!-- PhotoSwipe Initialisierung -->
+    <script type="module">
+      import PhotoSwipeLightbox from "https://unpkg.com/photoswipe@5/dist/photoswipe-lightbox.esm.js";
+
+      const lightbox = new PhotoSwipeLightbox({
+        gallery: ".gallery",
+        children: "a",
+        pswpModule: () =>
+          import("https://unpkg.com/photoswipe@5/dist/photoswipe.esm.js"),
+      });
+
+      lightbox.init();
+    </script>
+
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    color: #eee;
+    background-color: #1a1a1a;
+  }
+
+  /* HEADER NAV */
+  .top-nav {
+    width: 100%;
+    padding: 1.2rem 0;
+    display: flex;
+    justify-content: center;
+    background-color: #222;
+  }
+
+  .nav-inner {
+    display: flex;
+    gap: 2.2rem;
+  }
+
+  .nav-inner a {
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    color: #eee;
+  }
+
+  .nav-inner a:hover {
+    opacity: 0.6;
+  }
+
+  /* FOOTER */
+  footer {
+    margin-top: 6rem;
+    padding: 3rem 1.5rem;
+    background: #000;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: center;
+  }
+
+  .footer-nav {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .footer-nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 0.03em;
+  }
+
+  .footer-nav a:hover {
+    opacity: 0.6;
+  }
+body {
+  background-color: #1a1a1a !important;
+  color: #eee !important;
+}
+</style>
